@@ -65,8 +65,6 @@ public class LogService {
         logsEntity.setCreationDate(OffsetDateTime.now());
         logRepository.save(logsEntity);
     }
-
-    // Metodo de Servicio : Obtencion de Todos los Registros (Bitacora) del Sistema mediante el uso de Filtros //
     public List<LogResponseDTO> getLogsFromDBFilter(Integer limit,
                                                     Integer page,
                                                     String tableName, String operationName,
