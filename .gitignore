@@ -152,4 +152,4 @@ vite.config.ts.timestamp-*
 .idea/**/dataSources.local.xml
 
 # Project files
-*.iws
+*.iws.idea/
